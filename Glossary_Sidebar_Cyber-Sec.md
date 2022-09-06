@@ -23,5 +23,20 @@
 
 **Economic Impact**- Huge
 
+**C.I.A**- +Confidentially(Only those who should have access to data do)
+           +Integrity(Ensures the data has not been changed)
+           +Availability(Data is accessible when needed)
+
+**Hacktivism**- +Denial of Service
+                +Defacement
+                +Information disclosure 
+
+**6 Cybersecurity "Concepts"**- +Keep it simple
+                                +Defense in depth
+                                +Think like an adversary 
+                                +Integrity
+                                +Availability 
+
+
 
 
