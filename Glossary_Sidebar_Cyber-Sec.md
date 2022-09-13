@@ -63,6 +63,7 @@ through an information system via unauthorized access, destruction, disclosure, 
 
 **Attacks Defined**- Any kind of malicious activity that attempts to collect, disrupt, deny, degrade, or destroy information system resources or the information itself (NIST). An attempt to gain unauthorized access to system services, resources, or information, or an attempt to compromise system integrity, availability, or confidentiality (NIST)
 
+
 **Attackers can be** - A curious teenager, a disgruntled worker, hacktivists, sophisticated criminal organizations, terrorists, a nation-state or affiliated group. Motivated by theft, disclosure, disruption, destruction and/or subversion. Inside or outside of an organization.
 
 
@@ -126,4 +127,10 @@ Most of the time, a threat model includes:
 	+Risk = Likelihood x Consequences
 	+Risks can target organizational operations such as the mission, function, image, or reputation, as well as risk to data, hardware and software.
 
+https://www.youtube.com/watch?v=hzC6BONJgsQ 
+
+**OSINT**- Open Source Intelligence 
+          + Our personal information is stored in public databases, on social medias, and plenty of other places across the internet
+          + Open source places can store information on the public and cause harm to a person or organization (OSINT)
+          + mainly starts at the OSINT website
 
