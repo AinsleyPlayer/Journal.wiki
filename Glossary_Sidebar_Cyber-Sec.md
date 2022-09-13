@@ -39,4 +39,91 @@
 
 
 
+**Logic Bomb** - a type of malware that stays low until the timer runs out, then sets off the attack, making it a lot harder to identify and to trace back to the attackers.
+
+** Threat Defined** - A threat is anything that can exploit a vulnerability, intentionally or accidentally, and obtain, damage, or destroy an asset. 
++Any circumstance or event with the potential to adversely impact:
++Organizational operations (including mission, functions, image, or reputation)
++Organizational assets
++Individuals
++Other organizations
++The Nation 
+through an information system via unauthorized access, destruction, disclosure, modification of information, and/or denial of service. (NIST) Not all threats have malicious intent, such as end users that accidentally click on a phishing link.
+
+
+**Threats can be**- Natural events such as floods, wildfires, hurricanes, earthquakes. Environmental events such as climate change, global pandemic, power outage/brownouts. Unintentional events, human error (misconfiguration, lack of awareness, complacency) – non-malicious threats. Intentional acts by an adversary.
+
+
+		
+**Threats** 
++Intentional
++Unintentional
++Acts of Nature
++Environmental
+
+**Attacks Defined**- Any kind of malicious activity that attempts to collect, disrupt, deny, degrade, or destroy information system resources or the information itself (NIST). An attempt to gain unauthorized access to system services, resources, or information, or an attempt to compromise system integrity, availability, or confidentiality (NIST)
+
+**Attackers can be** - A curious teenager, a disgruntled worker, hacktivists, sophisticated criminal organizations, terrorists, a nation-state or affiliated group. Motivated by theft, disclosure, disruption, destruction and/or subversion. Inside or outside of an organization.
+
+
+
+
+
+**Attacks** 
+		+Theft
+		+Disclosure
+		+Disruption
+		+Destruction and/or
+		+Subversion 
+
+**Vulnerability Defined** - Weakness in an information system, system security procedures, internal controls, or implementation that could be exploited or triggered by a threat source. (NIST) A vulnerability is exploited (used). 
+
+**Vulnerabilities can be** - Human (errors due to lack of awareness, carelessness). Physical (unlocked doors, shoulder surfing, dumpster diving, lost or stolen hardware). Network (mobile use). Hardware (evil hardware, design flaws).  Software (lack of secure coding practices). A combination of these into a system might create vulnerabilities that the individual components do not have on their own.
+
+**Vulnerability** + A threat requires a vulnerability,
+		   +Weakness or Flaw
+
+
+**Software Vulnerability**- A security flaw, glitch, or weakness found in software that can be exploited by an attacker.
+
+**Importance of securing software**- Some examples where insecure software could lead to loss of CIA 
+          +Do you want private information (your grades) to be viewed or stolen?  (Loss of confidential data)
+          +What if you couldn’t access a timed online exam? (Loss of Availability)
+          +What if someone changed your homework scores – decreasing them all by 1-5 points? (Loss of data integrity)
+
+
+
+
+
+
+**Cyber Threat**- A cyber threat is an attempt to damage or disrupt a computer network or system. 
+          +Cyber threats can become a reality if there are vulnerabilities present within 
+          +A network
+          +Hardware, or 
+          +Software
+    which allow an attacker to reduce a system's information assurance
+
+
+**Intentional Threat Sources and Motivations**- National Governments (State actors or APTs) – disruption, destruction
+           +Terrorists – theft, destruction, disruption
+           +Industrial Spies and Organized Crime Groups – theft and fraud for monetary gain
+           +Hacktivists – motivated by ideology to disrupt, disclose to gain attention
+           +Hackers – disruption, disclosure
+           +Bot-net operators – take control of systems to disrupt
+           +Phishers and Spammers – identity theft, theft of information for monetary gain
+           +Insiders – can use unrestricted access for theft, disruption, or destruction
+
+**Threat Modeling**-Works to identify, communicate, and understand threats and mitigations within the context of protecting something of value.
+Most of the time, a threat model includes:
+           +A description / design / model of what you’re worried about
+           +A list of assumptions that can be checked or challenged in the future as the threat landscape changes
+           +A list of potential threats to the system
+           +A list of actions to be taken for each threat
+           +A way of validating the model and threats, and verification of success of actions taken
+
+
+**Risk**- How likely is something to happen, and what the damage could occur if it happened
+	+Risk = Likelihood x Consequences
+	+Risks can target organizational operations such as the mission, function, image, or reputation, as well as risk to data, hardware and software.
+
 
