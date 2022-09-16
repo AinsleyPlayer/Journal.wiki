@@ -140,3 +140,32 @@ https://www.youtube.com/watch?v=hzC6BONJgsQ
 
 **Rainbow Table Attack** - A rainbow table attack is a password cracking method that uses a special table (a “rainbow table”) to crack the password hashes in a database. Applications don’t store passwords in plaintext, but instead encrypt passwords using hashes. After the user enters their password to login, it is converted to hashes, and the result is compared with the stored hashes on the server to look for a match. If they match, the user is authenticated and able to login to the application. 
 
+**Can two passwords have the same hash?** +Yes, called a Hash Collision 
+                                          +Passwords with the same hash - compromise of integrity 
+                                          +Hash collision attacks: find a password that will result in the same  hash from a reported breach and try to use that password to login
+
+**Can you guess a password by just looking at a hash?** +No. Hashes are designed to prevent guessing. Hashing algorithms are a one-way process.
+                                                        +Adversaries may check a hash in a pre-computed list, also known as a rainbow table.
+https://youtu.be/cczlpiiu42M
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
