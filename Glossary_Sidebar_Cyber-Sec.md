@@ -134,3 +134,9 @@ https://www.youtube.com/watch?v=hzC6BONJgsQ
           + Open source places can store information on the public and cause harm to a person or organization (OSINT)
           + mainly starts at the OSINT website
 
+**SHA-2(or SHA-256)** https://en.wikipedia.org/wiki/SHA-2 https://md5calc.com/hash
+
+**Hashing** - Can allow you to decrypt a password, keeps information as it is - secures original data/info and keeps it safe and untampered 
+
+**Rainbow Table Attack** - A rainbow table attack is a password cracking method that uses a special table (a “rainbow table”) to crack the password hashes in a database. Applications don’t store passwords in plaintext, but instead encrypt passwords using hashes. After the user enters their password to login, it is converted to hashes, and the result is compared with the stored hashes on the server to look for a match. If they match, the user is authenticated and able to login to the application. 
+
