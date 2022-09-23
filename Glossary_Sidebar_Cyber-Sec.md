@@ -134,6 +134,8 @@ https://www.youtube.com/watch?v=hzC6BONJgsQ
           + Open source places can store information on the public and cause harm to a person or organization (OSINT)
           + mainly starts at the OSINT website
 
+![image](https://user-images.githubusercontent.com/90421152/191999850-e41da80d-bfd0-4469-a6e5-2121d805817b.png)
+
 **SHA-2(or SHA-256)** https://en.wikipedia.org/wiki/SHA-2 https://md5calc.com/hash
 
 **Hashing** - Can allow you to decrypt a password, keeps information as it is - secures original data/info and keeps it safe and untampered 
@@ -148,10 +150,19 @@ https://www.youtube.com/watch?v=hzC6BONJgsQ
                                                         +Adversaries may check a hash in a pre-computed list, also known as a rainbow table.
 https://youtu.be/cczlpiiu42M
 
+**DNS**- +Hierarchical distributed naming system for any resource connected to an IP network
+         +Translates easy to remember host names to IP address
+         +eg: my.champlain.edu is 216.93.150.217
 
+![image](https://user-images.githubusercontent.com/90421152/192000896-1a2e0b5f-042b-425e-bfd6-885fed2bfc0c.png)
 
+![image](https://user-images.githubusercontent.com/90421152/192000979-1181653b-6fdd-4b85-8a92-c226444b80da.png)
 
-
+**Wireshark** - +Popular tool for “capturing” network traffic
+                +Also called “sniffing”
+                +Captures all traffic to and from local host
+                +Will parse packet “headers” and display the info in an organized way
+                +Can filter results to show specific sessions, protocols, hosts etc.
 
 
 
