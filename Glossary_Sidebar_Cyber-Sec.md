@@ -164,6 +164,76 @@ https://youtu.be/cczlpiiu42M
                 +Will parse packet “headers” and display the info in an organized way
                 +Can filter results to show specific sessions, protocols, hosts etc.
 
+**Cryptography Terms** +Cryptography: “lock and key” that protects data through “disguise”
+
+                       +Cryptographers: create lock and key
+
+                       +Cryptanalysts: attempt to remove the disguise
+
+                       +Cryptology is study of cryptography and cryptanalysis
+
+                       +Cipher: Method to disguise text
+
+                       +Plaintext: the original text
+
+                       +Ciphertext: the disguised text
+
+                       +Encrypt: the process of disguising
+
+                       +Decrypt: Remove disguise
+ 
+                       +Cryptography: “lock and key” that protects data through “disguise”
+
+                       +Cryptographers: create lock and key
+
+                       +Cryptanalysts: attempt to remove the disguise
+
+                       +Cryptology is study of cryptography and cryptanalysis
+
+
+**Symmetric Encryption** +A secret key: (number, word, a random string) 
+
+                            -applied to a message to change the content in a particular way. 
+ 
+                            -Can be as simple as shifting each letter by a number of places in the alphabet. 
+
+                            -If sender and recipient know the secret key, they can encrypt and decrypt messages
+
+                        +Pros – Fast, simple, and very effective 
+
+                        +Cons – Exchanging keys, keeping keys private
+
+**Asymmetric Encryption** +aka Public Key encryption
+                          
+                          +Uses “key pairs”
+
+                                -Public key – A key made available to anyone
+
+                                -Private key – Only the key owner knows
+
+                          +Any message encrypted using the public key can only be decrypted by the matching private key. 
+
+                          +Any message encrypted using the private key can only be decrypted by the matching public key. 
+
+
+**Hash Function**         +Algorithm that computes a fixed-bit-length string from a block of data
+
+                                     -“Message” is the data
+
+                                     -“Message Digest” is the fixed-bit string
+
+                                           --Often called “hash”
+
+                          +MD5 – creates 128 bit message digest
+
+                                     -Popular but has weaknesses
+
+                          +SHA-1: Creates 160 bit
+
+                          +SHA-2: 256 and 512 bit
+
+
+
 
 
 
