@@ -1,37 +1,14 @@
 
-1. How many physical disks are there and what are their capacities (do not include CD-ROM)?
+![image](https://user-images.githubusercontent.com/90421152/193665273-ee9a8e51-efbc-43a3-97b9-82818efc761e.png)
 
-3 Disks - Disk 0 has 120gb, Disk 1 has 4gb, and Disk 2 has 20mb
+![image](https://user-images.githubusercontent.com/90421152/193665333-900a2b10-19f8-42e1-a7a9-1ca35bbb2f4e.png)
 
-2. How many volumes are on these disks and what are their capacities?
+![image](https://user-images.githubusercontent.com/90421152/193665399-5f544dee-2acf-4a85-af93-a9466d688f2a.png)
 
-4 Volumes - (C:) = 119.51gb, InternalDisk = 19mb, System Reserved = 500mb, SystemDisposableDisk (E:) = 4gb
+![image](https://user-images.githubusercontent.com/90421152/193665447-3a374272-1e32-4399-ada3-277e776536c2.png)
 
-3. List the two “drive letters” used and their details:
+![image](https://user-images.githubusercontent.com/90421152/193665500-f8f67ae8-cf4e-45f7-a33f-b52c8d1aa056.png)
 
-(C:) 
+![image](https://user-images.githubusercontent.com/90421152/193665524-4bc31686-30f0-43e0-b2b9-587aa839e931.png)
 
-(E:)
-
-4. What file system is being used by these drives? You can right-click on a volume to get more details if you need to:
-
-NTFS
-
-5. Snip Output
-
-
-
-6. Snip Output
-
-
-7. Which volume number is the C drive assigned to? (show with snip)
-
-
-8. Is Disk 0 a boot disk? (show with snip)
-
-
-9. What is Allocation Unit Size (block size) on for this file system? What Allocation Unit Sizes are supported?
-
-
-10.What are the three stages run by chkdsk?
 
