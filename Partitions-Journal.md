@@ -35,3 +35,4 @@ NTFS
 
 10.What are the three stages run by chkdsk?
 
+snips wouldn't paste
