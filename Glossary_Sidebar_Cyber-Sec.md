@@ -12,7 +12,7 @@
 
 **Petya**- Got people to download Tor{dark web} to pay in bitcoin; could have been close to 30k; had their own support; they are running as a proper company; gave step by step instructions for Tor/Bitcoin; they really try to get you to pay and believe the threat is real(2019) 
 
-****A lot of companies are paying the ransom because of the content of the information that is on the line
+****A lot of companies are paying the ransom because of the content of the information that is at risk
 
 **Cyber Attack Motives** + Cyber-Crime
                          +Intellectual Property
