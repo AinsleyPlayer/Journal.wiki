@@ -233,6 +233,48 @@ https://youtu.be/cczlpiiu42M
                           +SHA-2: 256 and 512 bit
 
 
+Cyber-Physical System:
+
+**Smart Grid** - +A smart grid is an electrical grid which includes centralized monitoring and connectivity to smart meters, smart appliances, renewable energy resources, and energy efficient resources 
+
++Potentially vulnerable to false injection attacks where an adversary injects false readings into the grid to steal electrical energy or cause energy cut-off. 
+
++Potentially vulnerable to topology poisoning attacks where an adversary intercepts measurements, modifies them, and forwards to the control center to confuse the centralized topology monitoring and result in energy cut-off.
+
+
+**ICS**- +Industrial Control Systems (ICS) automate processes in many industries, including manufacturing, health care, transportation, and the military.
+
+
+**SCADA** - +Supervisory Control And Data Acquisition (SCADA) is a control system architecture comprising computers, networked data communications and graphical user interfaces (GUI) for industrial control system supervisory management.
+
++It uses peripheral devices like programmable logic controllers (PLC) as sensors and actuators to control the automated processes. 
+
+
+**PLCs** - Programmable logic controllers 
++ PLCs have limited processing capability, need to execute commands without delays, and cannot be easily updated or replaced like other computer components. 
+
++ PLCs usually don’t implement authentication, access control, encryption, nor integrity checks. 
+
++ Many PLCs are part of older systems never meant to go online and the systems were not designed to have security.
+
++PLCs are connected to computer machines part of the SCADA so if an adversary can seize control of a SCADA machine, it can issue and command to the PLC they wish. 
+
++Welcome, Stuxnet. 
+
+
+**IoT** - +Internet of Things (IoT) - Interconnected machines and devices equipped with processors, implementing an application logic
+++Internet (network connectivity)
++Ethernet (physical cable connection)
++WiFi
++3G/4G LTE
++Bluetooth, ZigBee, 6LoWPAN
+
+++Things
++High-end devices (smartphones, tablets, appliances)
++Low-end devices (sensors, actuators)
++Passive entities (QR-code, RFID)
+
+
 
 
 
