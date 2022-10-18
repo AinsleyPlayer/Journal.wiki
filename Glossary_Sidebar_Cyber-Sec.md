@@ -274,7 +274,7 @@ Cyber-Physical System:
 +Low-end devices (sensors, actuators)
 +Passive entities (QR-code, RFID)
 
-
+**AES** - symmetrical block cipher algorithm 
 
 
 
