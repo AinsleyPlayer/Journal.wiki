@@ -277,6 +277,10 @@ Cyber-Physical System:
 **AES** - symmetrical block cipher algorithm 
 
 
+**HTTPS** - The S in HTTPS means that the website is using secure communication to connect to the web server
+
+**Lock next to website URL** The lock indicates that HTTPS is being used and it is from a trusted organization. Read more at https://support.google.com/chrome/answer/95617?hl=en .
+
 
 
 
