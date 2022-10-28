@@ -63,11 +63,7 @@ through an information system via unauthorized access, destruction, disclosure, 
 
 **Attacks Defined**- Any kind of malicious activity that attempts to collect, disrupt, deny, degrade, or destroy information system resources or the information itself (NIST). An attempt to gain unauthorized access to system services, resources, or information, or an attempt to compromise system integrity, availability, or confidentiality (NIST)
 
-
 **Attackers can be** - A curious teenager, a disgruntled worker, hacktivists, sophisticated criminal organizations, terrorists, a nation-state or affiliated group. Motivated by theft, disclosure, disruption, destruction and/or subversion. Inside or outside of an organization.
-
-
-
 
 
 **Attacks** 
@@ -83,7 +79,6 @@ through an information system via unauthorized access, destruction, disclosure, 
 
 **Vulnerability** + A threat requires a vulnerability,
 		   +Weakness or Flaw
-
 
 **Software Vulnerability**- A security flaw, glitch, or weakness found in software that can be exploited by an attacker.
 
@@ -232,6 +227,7 @@ https://youtu.be/cczlpiiu42M
 
                           +SHA-2: 256 and 512 bit
 
+**Hash Functions** - A hash function maps digital data of arbitrary size to digital data of fixed size. The hash is sometimes called a message digest. A cryptographic hash function is a hash function that is considered practically impossible to invert (one-way-ness) or find collisions (i.e. two messages with the same hash value).
 
 Cyber-Physical System:
 
@@ -263,38 +259,87 @@ Cyber-Physical System:
 
 
 **IoT** - +Internet of Things (IoT) - Interconnected machines and devices equipped with processors, implementing an application logic
+
 ++Internet (network connectivity)
+
 +Ethernet (physical cable connection)
+
 +WiFi
+
 +3G/4G LTE
+
 +Bluetooth, ZigBee, 6LoWPAN
 
 ++Things
+
 +High-end devices (smartphones, tablets, appliances)
+
 +Low-end devices (sensors, actuators)
+
 +Passive entities (QR-code, RFID)
 
 **AES** - symmetrical block cipher algorithm 
-
 
 **HTTPS** - The S in HTTPS means that the website is using secure communication to connect to the web server
 
 **Lock next to website URL** The lock indicates that HTTPS is being used and it is from a trusted organization. Read more at https://support.google.com/chrome/answer/95617?hl=en .
 
-**Cryptography and the Main Tenets of Information Security** +Confidentiality = Encryption/decryption algorithms
-+Integrity = Hash functions
-+Authenticity = Digital signatures, digital certificates
-+Non-repudiation = Digital signatures, digital certificates
+**Cryptography and the Main Tenets of Information Security** +Confidentiality = Encryption/decryption algorithms.
+
++Integrity = Hash functions.
+
++Authenticity = Digital signatures, digital certificates.
+
++Non-repudiation = Digital signatures, digital certificates.
+
+**Requirements for a Cryptographic Hash Function** 
+
+**Variable Input/Fixed Output Size** - Can be applied to data of practically any size but the output is always a fixed number of bits.
+
+**Pre-Image Resistant** - Computationally infeasible to find the input value for a given hash value (one-way-ness).
+
+**Collision Resistant** -  Computationally infeasible to find two inputs that have the same hash value.
+
+**Efficiency** -  Easy (fast) to compute so practical on hardware and software.
+
+**Pseudo-Randomness** - The outputs pass tests designed to detect not truly random, but imitating randomness known as pseudorandomness.
+
+**Uses of Hash Functions** 
+
+**Digital Signatures** - When you sign messages digitally, the hash value of the message is encrypted instead of the message itself. This allows messages of arbitrary lengths to be signed
+
+**Password Files** - Hashes of passwords are stored, not the passwords themselves. Because no one can see the plain password, this provides an extra layer of security in case the password file is stolen.
+
+**Intrusion/Virus Detection** - A change in the hash value of a file may indicate an intrusion or a virus.
+
+**File Signature** -  Related to virus detection, hashes serve as a fingerprint or signature for a file. You can differentiate between one Notepad.exe from another. Hashes are used to verify downloaded files.
+
+**Construction of a Pseudorandom Number Generator** - One of the required properties of a cryptographic function is that the output has to pass pseudorandomness tests.
+
+**File Synchronization** -  Whether to upload a file or not for synchronization (for example with cloud storage) can be determined by checking the hash value of the file has changed or not since the last update.
+
+**Cryptographic Hash Function Algorithms**
+
+**MD - Message Digest Algorithms ** - +MD4 - Designed by Rivest 1990
+- 128 bit digests; used in TLS certificates
+- Practical collision attacks were developed against it 
+
++MD5 - Similar to MD4; security compromised, so it's not suitable for cryptographic use. 
 
 
+**VIRUS TOTAL** - Free website that will let you know if the file you have has a virus or not.
 
+**SHA = Secure Hash Algorithm** + SHA-1 - Designed by NSA
+-Published by NIST in 1993 as Federal Info. Processing Standard
+-Theoretical attacks developed for SHA1 in 2005 suggested the algorithm may not be secure enough for ongoing use.
 
+SHA-2 - Designed by NSA
+-Published by NIST in 2001 as Federal Info. Processing Standard
+-Includes six hash functions with digests that are 224, 256, 384 or 512 bits.
 
-
-
-
-
-
+SHA-3 - Designed by Bertoni,Daemen,Peeters,Van Assche 
+-Published by NIST in 2015 as the new standard
+-Not meant to replace SHA-2 as SHA-2 has not been broken
 
 
 
