@@ -281,6 +281,10 @@ Cyber-Physical System:
 
 **Lock next to website URL** The lock indicates that HTTPS is being used and it is from a trusted organization. Read more at https://support.google.com/chrome/answer/95617?hl=en .
 
+**Cryptography and the Main Tenets of Information Security** +Confidentiality = Encryption/decryption algorithms
++Integrity = Hash functions
++Authenticity = Digital signatures, digital certificates
++Non-repudiation = Digital signatures, digital certificates
 
 
 
